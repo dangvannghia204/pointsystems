@@ -49,17 +49,25 @@
         <h3>⏳ Đang kết nối máy chủ...</h3>
     </div>
 
-    <!-- Khung bao ngoài có nhiệm vụ cắt bỏ phần thừa -->
-    <div style="width: 100%; height: 600px; overflow: hidden; position: relative; border: 1px solid #ddd;">
+    <div style="position: relative; width: 100%; height: 100vh; overflow: hidden;">
       
-      <!-- Tăng chiều cao iframe thêm 32px để đẩy thanh báo cáo xuống dưới vùng bị cắt -->
+      <!-- 1. Khung nhúng Google Sheet -->
       <iframe 
-        src="https://docs.google.com/spreadsheets/u/4/d/e/2PACX-1vTezHDbQkmZ52qLaY9N3x_Ez7tAtRWTCx1q2IUJd3lN9O-HYEb4cV-z27_ojf0URZ52n6jXufk0UnGD/pubhtml?gid=2146204337&single=true&widget=false&headers=false&chrome=false" 
-        style="width: 100%; height: calc(100% + 32px); border: none;"
+        src="DAN_LINK_GOOGLE_SHEET_CUA_BAN_VAO_DAY" 
+        style="width: 100%; height: 100%; border: none;"
         frameborder="0">
       </iframe>
     
-    </div>
+      <!-- 2. Lớp phủ che dòng "Báo cáo vi phạm" ở dưới cùng -->
+      <div style="
+        position: absolute; 
+        bottom: 0; 
+        left: 0; 
+        width: 100%; 
+        height: 30px; 
+        background-color: #ffffff; 
+        z-index: 9999;">
+      </div>
 
 </body>
 </html>
