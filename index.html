@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hệ thống quản lý lưu trữ</title>
   <style>
-    /* 1. Xóa sạch lề mặc định và thanh cuộn thừa của trình duyệt */
     * {
       margin: 0;
       padding: 0;
@@ -15,31 +14,33 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
+      background-color: #ffffff;
     }
 
-    /* 2. Khung chứa cắt bỏ thanh thông báo phía trên của Google */
-    .canvas-wrapper {
+    .sheet-container {
       position: relative;
       width: 100vw;
       height: 100vh;
       overflow: hidden;
     }
 
-    /* 3. Đẩy iframe trồi lên trên 48px để giấu thanh "Báo cáo vi phạm" */
-    .canvas-wrapper iframe {
+    /* Đẩy iframe xuống dưới 28px để thanh "Báo cáo vi phạm" ở đáy bị cắt mất */
+    .sheet-container iframe {
       position: absolute;
-      top: -48px; /* Chiều cao tiêu chuẩn của thanh header Google Canvas */
+      top: 0; 
       left: 0;
       width: 100%;
-      height: calc(100vh + 48px); /* Bù lại đúng 48px ở đáy để không bị hụt màn hình */
+      height: calc(100vh + 28px); /* Tăng thêm 28px để đẩy footer xuống khỏi khung nhìn */
       border: none;
     }
   </style>
 </head>
 <body>
 
-  <div class="canvas-wrapper">
-    <iframe src="https://docs.google.com/spreadsheets/d/1hH1Kih4Kkz4UaY9-fxJeEpgjKz8zSrJR55HwIR9wUxo/edit?gid=2146204337#gid=2146204337"></iframe>
+  <div class="sheet-container">
+    <iframe 
+      src="https://docs.google.com/spreadsheets/u/4/d/e/2PACX-1vTezHDbQkmZ52qLaY9N3x_Ez7tAtRWTCx1q2IUJd3lN9O-HYEb4cV-z27_ojf0URZ52n6jXufk0UnGD/pubhtml?gid=2146204337&single=true">
+    </iframe>
   </div>
 
 </body>
