@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hệ thống tổ chức, quản lý lưu trữ</title>
+  <title>Phòng Thi 303 - Cổng Tra Cứu Điểm</title>
   <style>
     * {
       margin: 0;
@@ -14,7 +14,7 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background-color: #ffffff;
+      background-color: #f4f7fb; /* Trùng với màu nền xám xanh nhạt của trang đăng nhập */
     }
 
     .wrapper {
@@ -24,26 +24,14 @@
       overflow: hidden;
     }
 
-    /* Đẩy khung nhúng dài hơn màn hình 45px để cắt thanh thông báo ở đáy */
+    /* Kéo khung nhúng trồi lên trên 44px để đẩy thanh thông báo màu xanh ra khỏi màn hình */
     .wrapper iframe {
       position: absolute;
-      top: 0;
+      top: -44px; 
       left: 0;
       width: 100%;
-      height: calc(100% + 45px);
+      height: calc(100vh + 44px); /* Bù thêm 44px ở đáy để không bị hụt viền trắng dưới cùng */
       border: none;
-    }
-
-    /* Lớp phủ dự phòng che kín mép dưới cùng */
-    .bottom-mask {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 36px;
-      background-color: #ffffff;
-      z-index: 99999;
-      pointer-events: none;
     }
   </style>
 </head>
@@ -54,8 +42,6 @@
       src="https://docs.google.com/spreadsheets/u/4/d/e/2PACX-1vTezHDbQkmZ52qLaY9N3x_Ez7tAtRWTCx1q2IUJd3lN9O-HYEb4cV-z27_ojf0URZ52n6jXufk0UnGD/pubhtml?gid=2146204337&single=true">
     </iframe>
   </div>
-
-  <div class="bottom-mask"></div>
 
 </body>
 </html>
